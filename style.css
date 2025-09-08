@@ -1,0 +1,12 @@
+article {
+    border: 2px solid black;
+}
+
+a {
+    color:black;
+    text-decoration: none;
+}
+
+a:hover {
+    color:red;
+}
